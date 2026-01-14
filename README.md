@@ -1,4 +1,4 @@
-# Pong Game 🏓
+# Pong Game
 
 A Python implementation of the classic Pong game using the `turtle` module. Two players control paddles to bounce the ball back and forth while trying to score points against each other.
 
